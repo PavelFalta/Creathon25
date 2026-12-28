@@ -353,6 +353,7 @@ For detailed API documentation, see the docstrings in the source code files.
 ---
 
 Developed by The Laboratory of Data Analysis and Simulations.  
-More information at [odas.ujep.cz](http://odas.ujep.cz)
+More information at [odas.ujep.cz](http://odas.ujep.cz)  
+Maintained by Pavel Falta · [pavelfalta.cz](https://pavelfalta.cz)
 
 
